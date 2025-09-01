@@ -1,0 +1,163 @@
+/* Fonte geral */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+/* Navbar */
+.navbar {
+    background: linear-gradient(90deg, #007bff, #6610f2);
+}
+
+.navbar-brand {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #fff !important;
+}
+
+.navbar-toggler {
+    background-color: #eaeaea;
+}
+
+#cabecalho .nav .nav-link {
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+#cabecalho .nav .nav-link:hover,
+#cabecalho .nav .nav-link.active {
+    color: #ffd700;
+    font-weight: bold;
+}
+
+/* Hero / Carousel */
+.carousel-item img {
+    object-fit: cover;
+    height: 550px;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+/* Seções */
+.section-title {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.section-title span {
+    color: #007bff;
+}
+
+#sobre, #servicos, #contato {
+    padding: 60px 0;
+}
+
+#sobre {
+    background-color: #eef4ff;
+}
+
+#servicos {
+    background-color: #fff;
+}
+
+#contato {
+    background: linear-gradient(135deg, #007bff, #6610f2);
+    color: #fff;
+}
+
+/* Cards de Serviços */
+.card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    border-radius: 16px 16px 0 0;
+}
+
+/* Botões */
+.btn-primary {
+    background-color: #007bff;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 25px;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+/* Formulário */
+form label {
+    font-weight: bold;
+}
+
+form input, 
+form textarea {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* Redes sociais */
+.social-link li {
+    list-style: none;
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.social-link a {
+    color: #fff;
+    font-size: 1.4rem;
+    transition: color 0.3s;
+}
+
+.social-link a:hover {
+    color: #ffd700;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: #aaa;
+    padding: 15px 0;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* Responsividade */
+@media (max-width: 767px) {
+    .carousel-item img {
+        height: 280px;
+    }
+
+    .section-title {
+        font-size: 1.6rem;
+    }
+}
+
+
+.row img{
+    height:350px;
+}
+
+
+.carousel-inner img{
+    width: 1550px;
+    height: 600px;
+}
